@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: mycontainer
-        image: babusai/project-two
+        image: tirucloud/project-two
         ports:
         - containerPort: 5000
